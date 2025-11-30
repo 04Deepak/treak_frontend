@@ -24,7 +24,7 @@
 
     const timelineEvents = [
       { year: '2018', title: 'The Spark', description: 'A group of friends, fueled by their love for the Sahyadris, decides to share their passion.' },
-      { year: '2019', title: 'First Official Trek', description: 'Gadvede Trekkers hosts its first organized trek to Rajgad Fort with 20 participants.' },
+      { year: '2019', title: 'First Official Trek', description: 'TreknBook Trekkers hosts its first organized trek to Rajgad Fort with 20 participants.' },
       { year: '2021', title: 'Expanding Horizons', description: 'Introduced camping, corporate tours, and increased our team of certified guides.' },
       { year: '2023', title: 'Community Growth', description: 'Reached 5000+ happy trekkers and launched several eco-initiatives.' },
       { year: 'Today', title: 'Adventure Continues', description: 'Constantly exploring new trails and creating unforgettable memories.' },
@@ -44,7 +44,7 @@
               <Mountain size={64} className="mx-auto mb-4 text-accent-yellow" />
               <h1 className="text-4xl md:text-5xl font-extrabold mb-4 font-heading">Our Story: Fuelled by Adventure</h1>
               <p className="text-lg md:text-xl max-w-3xl mx-auto">
-                Learn about Gadvede Trekkers, our mission to connect people with nature, and the passionate team behind every journey.
+                Learn about TreknBook Trekkers, our mission to connect people with nature, and the passionate team behind every journey.
               </p>
             </div>
           </motion.section>
@@ -114,7 +114,7 @@
           
           {/* Why Choose Us? */}
           <section className="container mx-auto px-4">
-             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-heading text-primary">Why Choose Gadvede Trekkers?</h2>
+             <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 font-heading text-primary">Why Choose TreknBook Trekkers?</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {whyChooseUsItems.map((item, index) => (
                 <MotionCard 

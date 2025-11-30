@@ -17,10 +17,10 @@
     ];
 
     const ugcItems = [
-      { id: 1, user: 'AdventureSeeker_Riya', imageSlug: 'girl posing on a mountain top', caption: 'Conquered another peak with Gadvede Trekkers! #AdventureTime' },
+      { id: 1, user: 'AdventureSeeker_Riya', imageSlug: 'girl posing on a mountain top', caption: 'Conquered another peak with TreknBook Trekkers! #AdventureTime' },
       { id: 2, user: 'WildernessExplorer_Alok', imageSlug: 'drone shot of a lush green valley', caption: 'Lost in nature, found myself. Thanks for the amazing trek!'},
       { id: 3, user: 'TrailBlazer_Pooja', imageSlug: 'friends laughing around a campfire', caption: 'Campfire stories and new friends. Best weekend ever!'},
-      { id: 4, user: 'MountainMan_Vikram', imageSlug: 'close up of hiking boots on a rocky path', caption: 'These boots have seen some views! Thanks Gadvede!'},
+      { id: 4, user: 'MountainMan_Vikram', imageSlug: 'close up of hiking boots on a rocky path', caption: 'These boots have seen some views! Thanks TreknBook!'},
     ];
     
     const loyaltyTiers = [
@@ -128,7 +128,7 @@
           <section className="py-16" style={{ backgroundImage: 'linear-gradient(to bottom, rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url("data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%2300aeef\' fill-opacity=\'0.05\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")' }}>
             <div className="container mx-auto px-4">
               <h2 className="text-3xl md:text-4xl font-bold text-center mb-2 font-heading text-primary">Your Adventures, Your Stories</h2>
-              <p className="text-center text-muted-foreground mb-10 text-lg">Shared by our amazing community. Tag us @GadvedeTrekkers or use #GadvedeStories!</p>
+              <p className="text-center text-muted-foreground mb-10 text-lg">Shared by our amazing community. Tag us @TreknBookTrekkers or use #TreknBookStories!</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
                 {ugcItems.map((item, index) => (
                    <MotionCard 

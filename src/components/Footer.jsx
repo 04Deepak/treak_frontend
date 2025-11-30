@@ -36,7 +36,7 @@
               <div className="space-y-4">
                 <Link to="/" className="flex items-center space-x-2 text-2xl font-bold font-heading text-accent-yellow">
                   <MountainSnow size={32} />
-                  <span>Gadvede Trekkers</span>
+                  <span>TreknBook</span>
                 </Link>
                 <p className="text-sm text-secondary-foreground/80">
                   Where every trail leads to a story. Join us for unforgettable adventures from Pune & Mumbai.
@@ -87,7 +87,7 @@
             </div>
 
             <div className="border-t border-secondary-foreground/20 pt-8 text-center text-sm text-secondary-foreground/70">
-              <p>&copy; {currentYear} Gadvede Trekkers. All Rights Reserved. Adventure Awaits!</p>
+              <p>&copy; {currentYear} TreknBook. All Rights Reserved. Adventure Awaits!</p>
               <p className="mt-1">Designed with ❤️ by Hostinger Horizons</p>
             </div>
           </div>

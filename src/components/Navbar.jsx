@@ -4,6 +4,8 @@
     import { Button } from '@/components/ui/button';
     import { MountainSnow, Menu, X, Phone } from 'lucide-react';
     import { motion } from 'framer-motion';
+    import logo from '../assets/logo.png';
+
 
     const navLinks = [
       { to: '/', label: 'Home' },
@@ -37,10 +39,18 @@
           transition={{ type: 'spring', stiffness: 100, damping: 20 }}
         >
           <div className="container mx-auto px-4 flex justify-between items-center">
-            <Link to="/" className="flex items-center space-x-2 text-2xl font-bold font-heading text-primary hover:text-accent-yellow transition-colors">
-              <MountainSnow size={32} />
-              <span>Gadvede Trekkers</span>
+            <Link to="/" className="flex items-center space-x-2">
+              <img 
+                src={logo}                      // ✅ using imported variable
+                alt="TreknBook Logo" 
+                className="h-10 w-auto hover:scale-105 transition-transform duration-300"
+              />
+              <span className="text-2xl font-bold font-heading text-[#ff752d] hover:text-accent-yellow transition-colors">
+                TreknBook
+              </span>
+
             </Link>
+
 
             <div className="hidden md:flex items-center space-x-6">
               {navLinks.map((link) => (
