@@ -1,13 +1,13 @@
 # dependencies
 /node_modules
-/.pnp
-.pnp.js
+# /.pnp
+# .pnp.js
 
 # testing
-/coverage
+# /coverage
 
 # production build output (for Vite)
-/dist
+# /dist
 
 # local env files (IMPORTANT for not committing sensitive data)
 # .env
@@ -31,4 +31,4 @@ yarn-error.log*
 *.log
 
 # Vite-specific
-.vite/
+# .vite/
